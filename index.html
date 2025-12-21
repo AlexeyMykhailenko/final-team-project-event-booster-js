@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Booster</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="images/logo (4).png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="whole-wrapper">
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <div class="bg-logo"></div>
+          <img src="images/logo (2).svg" alt="logo">
+        </div>
+
+        <div class="h1-main">
+          <h1>FIND BEST EVENTS<br>AROUND THE WORLD</h1>
+        </div>
+
+        <div class="inputs">
+          <div class="input-wrapper">
+            <input type="text" placeholder="Start searching..." id="searchInput">
+            <img src="images/search icon.svg" alt="search" class="icon">
+          </div>
+
+          <div class="input-wrapper">
+            <select id="countrySelect">
+              <option disabled selected>Choose country</option>
+              <option value="UA">UKRAINE</option>
+              <option value="US">USA</option>
+              <option value="DE">GERMANY</option>
+              <option value="NL">NETHERLANDS</option>
+              <option value="FR">FRANCE</option>
+              <option value="IT">ITALY</option>
+            </select>
+            <img src="images/Polygon 1.svg" alt="arrow" class="icon">
+          </div>
+        </div>
+    </header>
+  </div>
+  <div class="container">
+    <main class="events-section">
+      <div id="events-container" class="events-grid"></div>
+      <div id="pagination" class="pagination"></div>
+    </main>
+  </div>
+  <div class="container">
+    <footer class="footer">
+      <h4>© 2021 | All Rights Reserved | Developed with ♥ by <a class="our-team-a" href="#" id="openTeamModal">GoIT
+          Students</a></h4>
+    </footer>
+  </div>
+
+  <!-- ==================================================MODAL========================================================= -->
+
+  <div class="modal">
+    <div class="cross">
+      <a href="#"><img id="closeModal2" src="images/close.svg" alt="cross-close" /></a>
+    </div>
+    <div class="logo1">
+      <img src="images/pic circle.svg" alt="logo1" />
+    </div>
+    <div class="main">
+      <div class="pic1">
+        <img src="images/pic (4).svg" alt="men" />
+      </div>
+      <div class="main1">
+        <div class="info">
+          <h3>INFO</h3>
+          <p>
+            Atlas Weekend is the largest music festival in Ukraine. More than
+            200 artists will create a proper music festival atmosphere on 10
+            stages
+          </p>
+        </div>
+        <div class="when">
+          <h3>WHEN</h3>
+          <p>2021-06-09 <br />20:00 (Kyiv/Ukraine)</p>
+        </div>
+        <div class="where">
+          <h3>WHERE</h3>
+          <p>Kyiv, Ukraine <br />VDNH</p>
+        </div>
+        <div class="who">
+          <h3>WHO</h3>
+          <p>The Black Eyed Peas</p>
+        </div>
+        <div class="prices">
+          <h3>PRICES</h3>
+          <div class="firstprice">
+            <img src="images/ticket1.svg" alt="ticket1" />
+            <p>Standart 300-500 UAH</p>
+          </div>
+          <div class="btn1">
+            <button class="buy-btn">
+              <h2 class="h2btn1">BUY TICKETS</h2>
+            </button>
+          </div>
+          <div class="secondprice">
+            <img src="images/ticket2.svg" alt="ticket2" />
+            <p>VIP 1000-1500 UAH</p>
+          </div>
+          <div class="btn1">
+            <button class="buy-btn">
+              <h2 class="h2btn2">BUY TICKETS</h2>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="moreautor">
+      <button>
+        <h3 class="h3-moreautor">MORE FROM THIS AUTOR</h3>
+      </button>
+    </div>
+  </div>
+
+  <div class="overlay" id="ticketModal">
+    <div class="modal-buy">
+      <button class="close-btn" id="closeBuy">&times;</button>
+      <h2>Buy Tickets</h2>
+      <p>Enter your details to confirm your purchase</p>
+
+      <form>
+        <label for="phone">Enter your phone number</label>
+        <input type="tel" id="phone" name="phone" placeholder="+380 __ ___ __ __" required />
+
+        <label for="ticket">Select ticket type</label>
+        <select id="ticket" name="ticket" required>
+          <option value="" disabled selected>Select...</option>
+          <option value="standard">Standard (300–500 UAH)</option>
+          <option value="vip">VIP (1000–1500 UAH)</option>
+        </select>
+
+        <button type="submit" class="btn-confirm">Confirm Purchase</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================================================MODAL END=================================================================== -->
+
+  <!-- ===========================================================TEAM MODAL==================================================================== -->
+
+  <div class="team-modal" id="teamModal">
+    <div class="team-snow"></div>
+
+    <div class="team-modal-content">
+      <span class="team-close" id="closeTeamModal">&times;</span>
+
+      <h2 class="team-title">Наша команда</h2>
+
+      <div class="team-grid">
+
+        <div class="team-member">
+          <div class="avatar-wrap">
+            <img src="images/photo_2025-12-10_00-15-04.jpg" class="avatar">
+          </div>
+          <h3>Михайленко Олексій</h3>
+          <p>Main секція: рендер, пагінація, стилі.</p>
+        </div>
+
+        <div class="team-member">
+          <div class="avatar-wrap">
+            <img src="images/АНОНИМ.png" class="avatar">
+          </div>
+          <h3>Шаренда Ілля</h3>
+          <p>Header, адаптиви, модальні вікна.</p>
+        </div>
+
+        <div class="team-member">
+          <div class="avatar-wrap">
+            <img src="images/photo_2023-11-28_20-24-47.jpg" class="avatar">
+          </div>
+          <h3>Аксьонов Дмитро</h3>
+          <p>Адаптиви для Main секції.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================TEAM MODAL END======================================================== -->
+
+
+
+
+
+
+
+
+
+
+  <script src="./index.js"></script>
+</body>
+
+</html>
